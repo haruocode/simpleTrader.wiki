@@ -1,1 +1,1 @@
-Welcome to the simpleTrader wiki!
+このレポジトリはYoutubeチャンネル「大阪コード学園」のTypescript入門講座で利用されているソースコードの一つです。
