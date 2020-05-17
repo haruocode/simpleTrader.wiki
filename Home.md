@@ -1,1 +1,1 @@
-このレポジトリはYoutubeチャンネル「[大阪コード学園](https://www.youtube.com/channel/UCQrojA1eV9Vb8FekN_N0rjQ)」のTypescript入門講座で利用されているソースコードの一つです。
+このレポジトリはYoutubeチャンネル「[大阪コード学園](https://www.youtube.com/channel/UCQrojA1eV9Vb8FekN_N0rjQ)」の[Typescript入門講座](https://www.youtube.com/playlist?list=PLkQpCfbvj0lylBox7BYe3qqOVDJgEM005)で利用されているソースコードの一つです。
